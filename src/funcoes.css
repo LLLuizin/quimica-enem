@@ -1,0 +1,14 @@
+.funcoes{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(330px,100%),1fr));gap:18px;margin-top:18px}
+.funcoes article{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:22px}
+.funcoes h3{margin:0 0 10px}
+.funcoes .formula{font:700 1.5rem var(--display);color:var(--ink);background:var(--surface2);border-radius:12px;padding:18px;text-align:center}
+.funcoes mark{background:#ffd35c;color:#1c1436;border-radius:6px;padding:2px 8px}
+.funcoes ul{padding-left:20px}
+.funcoes li{margin:6px 0}
+.funcoes .atencao{border-left:3px solid #e879f9;padding-left:12px;margin-bottom:0}
+.bancada .palco{min-height:640px}
+.bancada .palco .cena:has(+ .mol-barra){bottom:170px}
+.mol-barra{position:absolute;left:0;right:0;bottom:0;padding:14px 16px;background:var(--surface);border-top:1px solid var(--line);display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center}
+.mol-barra p,.mol-legenda{flex-basis:100%;margin:0}
+.mol-barra i{display:inline-block;width:13px;height:13px;border-radius:50%;background:#ffd35c;margin-right:6px;vertical-align:-1px}
+.mol-legenda{display:flex;flex-wrap:wrap;gap:14px;font-size:.85rem}

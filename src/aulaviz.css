@@ -1,0 +1,19 @@
+.licoes{display:grid;gap:22px}
+.licoes article{background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:clamp(18px,3vw,32px)}
+.licoes h3{font-size:1.45rem}
+.licoes p{max-width:66ch;font-size:1.05rem}
+.licoes .copos{display:flex;flex-wrap:wrap;justify-content:center;gap:28px;margin:18px 0}
+.licoes figure{margin:0;width:150px;text-align:center}
+.licoes figure svg{width:120px}
+.licoes figcaption{font-size:.85rem;color:var(--muted);line-height:1.4}
+.licoes pre{white-space:pre-wrap;font:600 1.05rem var(--display);text-align:center;background:var(--surface2);border-radius:12px;padding:16px}
+.licoes h4{margin:18px 0 6px;font-family:var(--display)}
+.licoes ol{padding-left:22px}
+.licoes li{margin:6px 0}
+.licoes aside{margin-top:16px;border-left:3px solid #e879f9;padding:4px 0 4px 14px}
+.licoes aside b{display:block;color:var(--p3)}
+.roteiro{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}
+.roteiro p{flex-basis:100%;margin:0}
+.roteiro button{font:600 .9rem var(--body);color:var(--ink);background:var(--surface2);border:1px solid var(--line2);border-radius:12px;padding:11px 16px;cursor:pointer}
+.roteiro button[aria-pressed=true]{background:var(--p4)}
+.roteiro .porque{margin-top:8px;padding:16px;border-radius:14px;background:var(--surface);color:var(--ink);font-size:1.05rem}

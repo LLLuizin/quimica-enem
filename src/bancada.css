@@ -1,0 +1,29 @@
+.bancada{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.bancada>div{background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:20px}
+.bancada .palco{position:relative;padding:0;min-height:520px;overflow:hidden;background:radial-gradient(circle at 50% 65%,#2c1d5c,var(--surface) 70%)}
+.bancada .cena{position:absolute;inset:0;cursor:grab;touch-action:pan-y}
+.bancada .cena canvas{display:block}
+.bancada .visor{position:absolute;left:16px;top:16px;display:flex;align-items:center;gap:12px;pointer-events:none}
+.visor strong{font:700 3rem var(--display)}
+.visor span{font-size:.85rem;color:var(--muted);line-height:1.3}
+.visor i{width:18px;height:18px;border-radius:50%;border:2px solid #fff}
+.bancada h3{font-size:1rem;margin:0 0 10px}
+.painel .opcoes{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:20px}
+.bancada button{font:600 .9rem var(--body);color:var(--ink);background:var(--surface2);border:1px solid var(--line);border-radius:12px;padding:10px 12px;cursor:pointer}
+.bancada button[aria-pressed=true]{border-color:var(--p2);box-shadow:inset 0 0 0 1px var(--p2)}
+.opcoes button{display:grid;gap:4px;text-align:left}
+.opcoes small{color:var(--muted);font-weight:500}
+.opcoes em{display:flex}
+.opcoes em i{flex:1;height:5px}
+.acoes{display:flex;flex-wrap:wrap;gap:8px}
+.bancada .acoes .forte{background:var(--p4);border-color:var(--p2)}
+.bancada .explica{border-color:var(--line2)}
+.lupa>div{display:grid;grid-template-columns:92px 1fr 72px;align-items:center;gap:10px;margin:10px 0;font-size:.85rem}
+.lupa span{height:12px;border-radius:6px;background:var(--surface2);overflow:hidden}
+.lupa span i{display:block;height:100%;transition:width .3s}
+.bancada .grafico{grid-column:1/-1}
+.grafico svg{width:100%;fill:var(--muted);font-size:10px}
+.grafico line{stroke:var(--line)}
+.grafico polyline{fill:none;stroke:var(--p2);stroke-width:2.5}
+.grafico circle{stroke:#fff;stroke-width:2}
+@media(max-width:900px){.bancada{grid-template-columns:minmax(0,1fr)}}

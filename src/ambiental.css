@@ -1,0 +1,38 @@
+.amb .vale{width:100%;border-radius:28px;display:block}
+.amb .nuvem{animation:deriva 26s linear infinite}
+.amb .chuva{stroke:#d8e27a;stroke-width:2;animation:cai .9s linear infinite}
+.amb .fumaca{animation:sobe 3s ease-out infinite;transform-box:fill-box}
+.amb .peixe{animation:nada 6s ease-in-out infinite alternate}
+.amb .ponto{cursor:pointer}
+.amb .ponto circle{fill:#ffffffdd;stroke:#7c3aed;stroke-width:3}
+.amb .ponto circle.ativo{fill:#ffd35c}
+.amb .ponto text{font:800 16px sans-serif;text-anchor:middle;fill:#241a45}
+@keyframes deriva{from{transform:translateX(-160px)}to{transform:translateX(520px)}}
+@keyframes cai{to{transform:translateY(110px);opacity:0}}
+@keyframes sobe{to{transform:translate(45px,-80px) scale(2.4);opacity:0}}
+@keyframes nada{to{transform:translateX(60px)}}
+@media(prefers-reduced-motion:reduce){.amb *{animation:none!important}}
+.amb .saude{display:grid;gap:8px;margin:18px 0}
+.amb .saude span{height:14px;background:var(--surface2);border-radius:8px;overflow:hidden}
+.amb .saude i{display:block;height:100%;transition:width .5s}
+.amb .saude em{color:var(--muted)}
+.amb .decisoes{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px}
+.amb fieldset{border:0;border-top:2px solid var(--p2);padding:10px 0 0;margin:0;display:grid;gap:6px;align-content:start;min-width:0}
+.amb legend{font:700 1.05rem var(--display)}
+.amb button{font:600 .9rem var(--body);color:var(--ink);background:var(--surface2);border:1px solid var(--line);border-radius:10px;padding:10px 12px;cursor:pointer;text-align:left}
+.amb button[aria-pressed=true]{background:var(--p4);border-color:var(--p2)}
+.amb .abas{display:flex;flex-wrap:wrap;gap:8px}
+.amb .cadeia{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:28px;counter-reset:e}
+.amb .cadeia li{counter-increment:e;position:relative;background:var(--surface);border:1px solid var(--line2);border-radius:16px;padding:18px;font-weight:600}
+.amb .cadeia li::before{content:counter(e);display:block;font:700 2rem var(--display);color:var(--p2)}
+.amb .cadeia li:not(:last-child)::after{content:'→';position:absolute;right:-22px;top:40%;color:var(--p3)}
+.amb .texto{font-size:1.1rem;max-width:68ch}
+.amb .pegadinha{border:2px dashed #ffd35c;border-radius:14px;padding:14px 18px}
+.amb .pegadinha b{display:block;color:#ffd35c}
+.amb .casos{display:grid;gap:18px}
+.amb .casos article{background:var(--surface);border-left:6px solid var(--p2);border-radius:6px 18px 18px 6px;padding:22px}
+.amb .casos button{margin:0 8px 8px 0}
+.amb .casos .certo{background:#14663f;border-color:#3ecf8e}
+.amb .casos .errado{background:#6e1f33;border-color:#ff5f6d}
+.amb .vale-rolagem{overflow-x:auto;border-radius:24px}
+.amb .vale{min-width:720px;border-radius:24px}

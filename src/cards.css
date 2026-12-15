@@ -1,0 +1,29 @@
+.materias{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:28px;margin-top:24px}
+.materias>.reveal{display:flex}
+.materia{flex:1;display:flex;flex-direction:column;padding:0;border:0;border-radius:14px;overflow:hidden;cursor:pointer;text-align:left;font:inherit;background:var(--bg);color:var(--fg);transition:transform .6s var(--ease),box-shadow .35s;transform:perspective(900px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg)) translateY(var(--ty,0px))}
+.materia:hover,.materia:focus-visible{--ty:-6px;box-shadow:0 22px 36px -20px #000}
+.materia:hover{transition:transform .12s ease-out,box-shadow .35s}
+.materia svg{display:block;width:100%;aspect-ratio:40/23}
+.materia-txt{display:flex;flex-direction:column;gap:6px;padding:18px 22px 22px}
+.materia-txt strong{font:700 1.45rem/1.15 'Bricolage Grotesque',var(--display)}
+.materia-txt span{font-size:.95rem;line-height:1.5;opacity:.85}
+
+.materia .sway,.materia .tilt-beam,.materia .flame,.materia .hop{transform-box:fill-box}
+.materia .sway{transform-origin:left center}
+.materia .tilt-beam{transform-origin:center top;transition:transform .8s var(--ease)}
+.materia .flame{transform-origin:center bottom}
+.materia .bubble,.materia .lamp-glow{opacity:.15;transition:opacity .4s}
+
+.materia:is(:hover,:focus-visible) .sway{animation:sway 2.4s ease-in-out infinite alternate}
+.materia:is(:hover,:focus-visible) .tilt-beam{transform:rotate(-4deg)}
+.materia:is(:hover,:focus-visible) .flame{animation:flame .45s ease-in-out infinite alternate}
+.materia:is(:hover,:focus-visible) .bubble{opacity:1;animation:bubble 1.6s ease-in infinite}
+.materia:is(:hover,:focus-visible) .lamp-glow{opacity:.55}
+.materia:is(:hover,:focus-visible) .hop{animation:hop .6s ease-out}
+
+@keyframes sway{to{transform:rotate(6deg)}}
+@keyframes flame{to{transform:scale(.92,1.18)}}
+@keyframes bubble{from{transform:translateY(0)}to{transform:translateY(-70px)}}
+@keyframes hop{50%{transform:translateY(-10px)}}
+@media(max-width:380px){.materias{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){.materia,.materia *{animation:none!important;transition:none!important}}

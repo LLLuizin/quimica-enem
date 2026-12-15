@@ -1,0 +1,21 @@
+.aulas details{border-bottom:1px solid var(--line);padding:4px 0}
+.aulas summary{cursor:pointer;font:600 1.08rem var(--display);padding:14px 0}
+.aulas details[open] summary{color:var(--p3)}
+.aulas p{max-width:68ch}
+.aulas .ex{border-left:3px solid var(--p1);padding-left:14px;color:var(--ink)}
+.reator{background:var(--surface);border:1px solid var(--line2);border-radius:22px;padding:clamp(16px,3vw,30px)}
+.reator .abas{display:flex;flex-wrap:wrap;gap:8px}
+.reator .abas button{font:600 .9rem var(--body);color:var(--muted);background:none;border:1px solid var(--line);border-radius:10px;padding:9px 14px;cursor:pointer}
+.reator .abas button[aria-pressed=true]{background:var(--p4);border-color:var(--p2);color:#fff}
+.reator .eq{font:600 1.25rem var(--display);color:var(--ink);text-align:center;margin:20px 0 8px}
+.reator canvas{display:block;width:100%;height:clamp(300px,48vw,440px);cursor:grab;touch-action:pan-y;border-radius:16px;background:radial-gradient(circle,rgba(124,58,237,.22),transparent 68%)}
+.reator canvas:active{cursor:grabbing}
+.reator>.btn{display:block;margin:8px auto 22px}
+.reator .controles{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;margin-bottom:18px}
+.reator label{display:grid;gap:8px;font-weight:600}
+.reator input{accent-color:var(--p1);width:100%}
+.reator select{background:var(--surface2);color:var(--ink);border:1px solid var(--line2);border-radius:8px;padding:8px}
+.reator table{width:100%;border-collapse:collapse;text-align:left}
+.reator th,.reator td{padding:10px 6px;border-bottom:1px solid var(--line)}
+.reator .nota{font-size:.88rem;margin:14px 0 0}
+.reator .legenda{display:flex;flex-wrap:wrap;justify-content:center;gap:18px;list-style:none;padding:0;margin:10px 0 14px}.reator .legenda li{display:flex;align-items:center;gap:8px;font-weight:600}.reator .legenda span{display:grid;place-items:center;width:28px;height:28px;border-radius:50%;font-weight:800;border:1px solid var(--line2)} 
