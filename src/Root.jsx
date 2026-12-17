@@ -106,8 +106,8 @@ function Home({ go }) {
 }
 
 export default function Root() {
-  const [id, setId] = useState('home')
-  const go = k => { setId(k); scrollToTop() }
+  const [id, setId] = useState(() => { const h = location.hash.slice(1); return TOPICS.some(x => x.id === h) ? h : 'home' })
+  const go = k => { setId(k); history.replaceState(null, '', k === 'home' ? location.pathname : '#' + k); scrollToTop() }
   const idx = TOPICS.findIndex(x => x.id === id)
   const t = TOPICS[idx], ex = t && EXTRA[t.id]
   return (

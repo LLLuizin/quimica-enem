@@ -39,7 +39,16 @@ function monta(rx) {
   const at = {}
   rx.R.forEach(m => m.a.forEach(([id, el, dx, dy]) => { at[id] = { id, el, r: [m.c[0] + dx, m.c[1] + dy] } }))
   rx.P.forEach(m => m.a.forEach(([id, , dx, dy]) => { at[id].p = [m.c[0] + dx, m.c[1] + dy] }))
-  Object.values(at).forEach((a, i) => { a.l = [215 + ((i * 67) % 170), 55 + ((i * 41) % 150)] })
+  /* átomos livres: ficam a meio caminho entre onde estavam e onde vão parar, e um relaxamento afasta quem sobrepõe */
+  const L = Object.values(at)
+  L.forEach(a => { a.l = [a.r[0] * 0.45 + a.p[0] * 0.55, a.r[1] * 0.45 + a.p[1] * 0.55] })
+  for (let k = 0; k < 80; k++) for (let i = 0; i < L.length; i++) for (let j = i + 1; j < L.length; j++) {
+    const A = L[i].l, B = L[j].l
+    let dx = B[0] - A[0], dy = B[1] - A[1]
+    const d = Math.hypot(dx, dy) || 0.01
+    if (d < 50) { const f = (50 - d) / 2 / d; dx *= f; dy *= f; A[0] -= dx; A[1] -= dy; B[0] += dx; B[1] += dy }
+  }
+  L.forEach(a => { a.l[0] = Math.min(Math.max(a.l[0], 215), 385); a.l[1] = Math.min(Math.max(a.l[1], 55), 225) })
   return at
 }
 
