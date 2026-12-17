@@ -98,4 +98,6 @@ src/
 
 ## Feito por
 
-Luizin, [@LLLuizin](https://github.com/LLLuizin).
+Luiz Felippe Fuly Netto da Silva (Luizin), [@LLLuizin](https://github.com/LLLuizin).
+
+Contato: [lfelippenetto@gmail.com](mailto:lfelippenetto@gmail.com)
